@@ -1,0 +1,48 @@
+{
+  "heads": [
+    {
+      "outer_fold": 0,
+      "inner_threshold": -0.5072768330574036,
+      "checkpoint": {
+        "path": "/home/xlliu/SVFusionNet_work/v13/checkpoints/coldstart_frozen_acceptance_20261020_1/retained.outer0.npz",
+        "SHA256": "a1d968f96c00d2fa4f3800d91e398b7061c88af730ed8fb905b3302943cbb457"
+      }
+    },
+    {
+      "outer_fold": 1,
+      "inner_threshold": -0.44415420293807983,
+      "checkpoint": {
+        "path": "/home/xlliu/SVFusionNet_work/v13/checkpoints/coldstart_frozen_acceptance_20261020_1/retained.outer1.npz",
+        "SHA256": "d67885850855b03b910687d9ff511a3c65fc64e5b038850c1a2eeadf24e29980"
+      }
+    },
+    {
+      "outer_fold": 2,
+      "inner_threshold": -0.1907668560743332,
+      "checkpoint": {
+        "path": "/home/xlliu/SVFusionNet_work/v13/checkpoints/coldstart_frozen_acceptance_20261020_1/retained.outer2.npz",
+        "SHA256": "fb2a699bd2c71f1f3f8f00206e45e4c55edacf5acbbf09c0322d6c622dda7921"
+      }
+    },
+    {
+      "outer_fold": 3,
+      "inner_threshold": -0.28419435024261475,
+      "checkpoint": {
+        "path": "/home/xlliu/SVFusionNet_work/v13/checkpoints/coldstart_frozen_acceptance_20261020_1/retained.outer3.npz",
+        "SHA256": "1d6f1bdc30eeae7ff9e685b849ed5a18e8c9fc76fa39db92cb0928ba7be54a54"
+      }
+    },
+    {
+      "outer_fold": 4,
+      "inner_threshold": -0.4738155007362366,
+      "checkpoint": {
+        "path": "/home/xlliu/SVFusionNet_work/v13/checkpoints/coldstart_frozen_acceptance_20261020_1/retained.outer4.npz",
+        "SHA256": "b4dcda4a293f0aa0d79b5aa5b464c8b9359bb6078fd8026c2b033f496fe9fb8e"
+      }
+    }
+  ],
+  "chromosome_fold": "int(SHA256(chrom)[:8],16)%5",
+  "training_uses_development_sample": true,
+  "not_independent_test": true,
+  "no_candidate_decisions_or_measurements_included": true
+}

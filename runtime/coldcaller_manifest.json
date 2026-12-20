@@ -1,0 +1,42 @@
+{
+  "kind": "FROZEN_COLD_CALLER_SOURCE_SNAPSHOT",
+  "files": {
+    "anchor_inventory.py": "1e06fa88c089482564409c46a76f063b3705d8fbf2f10630bd98e7fbd25d3a78",
+    "binding_helpers.py": "e3bfc2a1e82fefd97acef8765ef1c9fe40fbb709bb92f056e066dc0a6bc5c762",
+    "coldcaller_runtime.py": "25aab47f83918271e8446ec6146500002b818b1da52d5520637a21d15591b7f7",
+    "coldstart_common.py": "d644cfc3af349bb2c0535a9682c6aa1e9d5852e5c3c9233644f28a8021207ec5",
+    "event_bound_input.py": "a549e3d6309a79c65a54df340395184a37715b7f24fcef67119fe4995f9f29b4",
+    "event_partition.py": "48c5d236f07563573ad8a97435b67a76fa711321527367d1c14c3f451f105ece",
+    "frozen_head_parameters.json": "fad9e599a90e0245838bae498f24257b4ee55e2184e46f6acc5dfdbad559b6e5",
+    "global_discovery_contract.py": "b0bd9a2eccfec6d17a7187d710631fe8ab667e996cd358f5502432ff13c1934f",
+    "head32_helpers.py": "913a797fb7fd6d7946e4b7dd8911b1208a45fdd2d749bf94e0e3acd54c965900",
+    "observed_certificate.py": "8feff29d8d82c3dbe385470caa3e2e3314990a49eab8cac740ecd38753f51a23",
+    "own_input_helpers.py": "3d61ef1803212c22f12ce65e49c05ec99361a4ac5ba2693b13e55ac977ca99e8",
+    "portable_stage1.py": "a2d3ce0d66336a80ceb047ce86342ce88f9ab53cc9302c77dfc887deadf8fcef",
+    "source_bound_geometry.py": "4e321dccc747eceabde6d5bd74d9da88b90295d3cd1da475cfd72ef73e714e6d",
+    "source_partition.py": "00df64dc3ececfb11c20f0dbff5a2f0545ade04d62d52f9f107fbe8a76bae712",
+    "static_NMS_functions.json": "aae3344b95b15f51ad59759ae69c913ca7357476b831997f074097cb2e54cc70",
+    "unified_entry.py": "1ed30a7690593b5c738ac4b0abfd29f8b156cd093992fdaf42aea63b99596092",
+    "v13_HG00733_reciprocal_export_20261020.py": "f5ac23c3e09e6234b880422f650eaec0cb02369d00bc04302c2277726546f7f4",
+    "v13_HG00733_streaming_inputs_20261020.py": "99623d6aa3d97eadea53468db114fddd56fb944b484a7a70d267332b17be831f",
+    "v13_physical_runtime_no_global_deadline_20261017.py": "2f767ac42978c8b940d072f44d93b44e1d39373300aa714c67628f142d01afb1",
+    "v13_chain_geometry_vcf.py": "3cf62aa96acfdac51f03c348636fc9c34bc2896e670cbfb67a5e3019b60dbd38",
+    "v13_structural_geometry.py": "fe94597e5c02643737325b771e7f6533877b7597fbb0a1db2aeb6c81670290ba",
+    "v13_NMS_finite_guard_snapshot_adapter_review_only_20261009.py": "74897fea19f4775bde7186bce11466b1aa6e9352fe5938dc3ec14ee0154d02bf",
+    "v13_NMS_finite_saved_receipt_runtime_BND_binding_missing_recovery1_20261010.py": "c63b71f239a9d5db8058ee1cf170f1a9cbd4cb4ce816787ba9dee929e60490a7",
+    "v13_NMS_identity_weak_guard_review_candidate_20261009.py": "ff93846ac2da5531bc94328c629b2fe318b71e517f44b526aa103559362265b3",
+    "v13_quality_original_geometry_caller_schema_recovery2_week_20261009.py": "0189f6b7a47d40f1b3a89cdf668e513ba80c8c450d5de0bad552d85fad86041a"
+  },
+  "external_checkpoint_pins": {
+    "/home/xlliu/SVFusionNet_work/v13/checkpoints/pilot_full_train_20261007_parallel1/v13_epoch_04.pt": "da12b18a2605fe3f833f8b51633a1ea592ce2ca244dce28473652503624c704a",
+    "/home/xlliu/SVFusionNet_work/v13/checkpoints/auxiliary_relation_supervision_20261007_1/relation_direct_epoch_08.pt": "39177d512fdd9dd1125b8dcada255437d4563a0ced59a6d8f30e87d381a784f3",
+    "/home/xlliu/SVFusionNet_work/v13/checkpoints/coldstart_frozen_acceptance_20261020_1/retained.outer0.npz": "a1d968f96c00d2fa4f3800d91e398b7061c88af730ed8fb905b3302943cbb457",
+    "/home/xlliu/SVFusionNet_work/v13/checkpoints/coldstart_frozen_acceptance_20261020_1/retained.outer1.npz": "d67885850855b03b910687d9ff511a3c65fc64e5b038850c1a2eeadf24e29980",
+    "/home/xlliu/SVFusionNet_work/v13/checkpoints/coldstart_frozen_acceptance_20261020_1/retained.outer2.npz": "fb2a699bd2c71f1f3f8f00206e45e4c55edacf5acbbf09c0322d6c622dda7921",
+    "/home/xlliu/SVFusionNet_work/v13/checkpoints/coldstart_frozen_acceptance_20261020_1/retained.outer3.npz": "1d6f1bdc30eeae7ff9e685b849ed5a18e8c9fc76fa39db92cb0928ba7be54a54",
+    "/home/xlliu/SVFusionNet_work/v13/checkpoints/coldstart_frozen_acceptance_20261020_1/retained.outer4.npz": "b4dcda4a293f0aa0d79b5aa5b464c8b9359bb6078fd8026c2b033f496fe9fb8e"
+  },
+  "baseline_postprocessing_source_pins": {},
+  "truth_records_included": false,
+  "old_predictions_included": false
+}

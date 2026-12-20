@@ -1,0 +1,13 @@
+{
+  "sources": {
+    "/home/xlliu/SVFusionNet_code/svfusionnet/data/vcf_utils.py": {
+      "full_actual_source": "def deduplicate_records(records: List[SVRecord], distance: int=100) -> List[SVRecord]:\n    if not records:\n        return []\n    records = sorted(records, key=lambda r: (r.chrom, r.start, -r.qual))\n    keep: List[SVRecord] = []\n    for rec in records:\n        if not keep:\n            keep.append(rec)\n            continue\n        last = keep[-1]\n        same_group = rec.chrom == last.chrom and rec.svtype == last.svtype and (abs(rec.start - last.start) <= distance) and (abs(rec.end - last.end) <= distance)\n        if same_group:\n            if rec.qual > last.qual:\n                keep[-1] = rec\n        else:\n            keep.append(rec)\n    return keep",
+      "SHA256": "961b1ba2716f738cb920111e59a00f7ec44ed9f0eaea7087605d9606df5f5ac5"
+    },
+    "/home/xlliu/SVFusionNet_code/svfusionnet/inference/pipeline.py": {
+      "full_actual_source": "def _type_aware_soft_nms(records: List[SVRecord], *, cluster_window: int=500, sigma: float=0.5) -> List[SVRecord]:\n    \"\"\"Type-aware Soft-NMS: penalise overlapping same-type calls, don't delete.\n\n    score \u2190 score \u00d7 exp(-iou\u00b2 / sigma)\n    Low-scored calls survive for downstream per-type threshold filtering.\n    \"\"\"\n    if not records:\n        return []\n    records = sorted(records, key=lambda r: (r.chrom, r.svtype, r.start, -r.qual))\n    n = len(records)\n    for i in range(n):\n        if records[i].qual <= 0:\n            continue\n        for j in range(i + 1, n):\n            if records[j].qual <= 0:\n                continue\n            if records[j].chrom != records[i].chrom:\n                break\n            if records[j].svtype != records[i].svtype:\n                continue\n            if abs(records[j].start - records[i].start) > cluster_window:\n                break\n            overlap_start = max(records[i].start, records[j].start)\n            overlap_end = min(records[i].end, records[j].end)\n            span_i = max(1, records[i].end - records[i].start)\n            span_j = max(1, records[j].end - records[j].start)\n            iou = max(0.0, (overlap_end - overlap_start) / min(span_i, span_j))\n            if iou > 0:\n                penalty = np.exp(-iou ** 2 / sigma)\n                records[j].qual = float(records[j].qual) * penalty\n    return [r for r in records if r.qual > 0]",
+      "SHA256": "37aa38d2844a6679a037445171e11e2c0594013e45a2f362b3cfc5472bdb3b96"
+    }
+  },
+  "code_only_no_measurements_or_decisions": true
+}

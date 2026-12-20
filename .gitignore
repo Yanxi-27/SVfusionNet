@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+results/
+data/
+*.bam
+*.bai
+*.cram
+*.sra
+*.fastq*
+*.fq*
+*.zip
